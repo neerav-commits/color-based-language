@@ -1,0 +1,46 @@
+#predefined {
+    height: 500px;
+    width: 500px;
+}
+
+.code {
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+}
+
+#print {
+    background-color: aqua;
+}
+
+#variable {
+    background-color: aquamarine;
+}
+
+#if {
+    background-color: blanchedalmond;
+}
+
+#else {
+    background-color: burlywood;
+}
+
+#elif {
+    background-color: cadetblue;
+}
+
+#for {
+    background-color: darkcyan;
+}
+
+#while {
+    background-color: darkgray;
+}
+
+#function {
+    background-color: darkseagreen;
+}
+
+#object {
+    background-color: deepskyblue;
+}
