@@ -5,10 +5,17 @@ const evt = () => {
 //to print
 let display = document.querySelector("#print");
 display.addEventListener("click", evt);
+display.addEventListener("click", () => {
+  let value = prompt("What to print?");
+  document.querySelector("#output").innerText = value;
+});
 
 //setting variable
 let variable = document.querySelector("#variable");
 variable.addEventListener("click", evt);
+variable.addEventListener("click", () => {
+  let variable = prompt("What to print?");
+});
 
 //if
 let cond1 = document.querySelector("#if");
